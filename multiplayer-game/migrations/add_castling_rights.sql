@@ -1,0 +1,2 @@
+ALTER TABLE games
+    ADD COLUMN castling_rights VARCHAR(4) NOT NULL DEFAULT '';

@@ -1,0 +1,4 @@
+ALTER TABLE games
+    ADD COLUMN rematch_white TINYINT(1) NOT NULL DEFAULT 0,
+    ADD COLUMN rematch_black TINYINT(1) NOT NULL DEFAULT 0,
+    ADD COLUMN rematch_room_code VARCHAR(6) NULL DEFAULT NULL;
